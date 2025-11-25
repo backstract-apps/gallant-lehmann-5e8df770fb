@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gallant-lehmann-5e8df770fb-srv
+spec:
+  selector:
+    app: gallant-lehmann-5e8df770fb
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
